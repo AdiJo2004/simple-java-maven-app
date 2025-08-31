@@ -1,5 +1,8 @@
 pipeline {
     agent any
+    tools {
+    maven 'Maven_latest'   // the name you gave in Jenkins tool config
+        }
     stages {
         stage('Build') {
             steps {
